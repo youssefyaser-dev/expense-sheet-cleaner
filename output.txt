@@ -1,0 +1,6 @@
+Input rows: 8 | clean rows: 5 | rejected: 2
+  office            1250.50
+  utilities          499.00
+  uncategorised      310.00
+  meals              177.50
+  TOTAL             2237.00

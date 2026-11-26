@@ -1,0 +1,9 @@
+date,vendor,category,amount
+2026-03-01,  nile  office supplies ,Office,"1,250.50"
+01/03/2026,Nile Office Supplies,office,1250.50
+03-05-2026,cairo   internet,Utilities,$499
+"5 Mar 2026",Delta Cafe,Meals,"85,5"
+"Mar 07, 2026",delta cafe,meals,92
+not a date,Broken Row,Misc,10
+2026-03-09,Giza Print,,310.00
+2026-03-10,Giza Print,Office,abc
